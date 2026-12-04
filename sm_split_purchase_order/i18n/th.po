@@ -1,0 +1,151 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e-20250424\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:05+0000\n"
+"PO-Revision-Date: 2026-12-04 01:05+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__company_id
+msgid "Company"
+msgstr "บริษัท"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__create_uid
+msgid "Created by"
+msgstr "สร้างโดย"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__create_date
+msgid "Created on"
+msgstr "สร้างเมื่อ"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__display_name
+msgid "Display Name"
+msgstr "แสดงชื่อ"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__write_uid
+msgid "Last Updated by"
+msgstr "อัปเดตครั้งล่าสุดโดย"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__write_date
+msgid "Last Updated on"
+msgstr "อัปเดตครั้งล่าสุดเมื่อ"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__number_of_parts
+msgid "Number of split"
+msgstr "จำนวนการแยก"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid ""
+"Number of split must be between two and the number of product lines, "
+"including the original RFQ."
+msgstr ""
+"จำนวนการแยกต้องอยู่ระหว่างสองถึงจำนวนรายการผลิตภัณฑ์ รวมถึง RFQ ดั้งเดิมด้วย"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Only draft or sent RFQs can be split."
+msgstr "สามารถแบ่งได้เฉพาะ RFQ แบบร่างหรือที่ส่งเท่านั้น"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Only unprocessed draft or sent RFQs can be split."
+msgstr "สามารถแยกเฉพาะแบบร่างที่ยังไม่ได้ประมวลผลหรือ RFQ ที่ส่งได้"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_parent_id
+msgid "Parent PO"
+msgstr "ผู้ปกครอง PO"
+
+#. module: sm_split_purchase_order
+#: model:ir.model,name:sm_split_purchase_order.model_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__order_id
+msgid "Purchase Order"
+msgstr "คำสั่งซื้อ"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Purchase Orders"
+msgstr "คำสั่งซื้อ"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Select an RFQ from your allowed companies."
+msgstr "เลือก RFQ จากบริษัทของคุณที่ได้รับอนุญาต"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Select exactly one draft RFQ to split."
+msgstr "เลือก RFQ แบบร่างหนึ่งรายการที่จะแยก"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_child_count
+msgid "Split PO Count"
+msgstr "แยกจำนวน PO"
+
+#. module: sm_split_purchase_order
+#: model:ir.actions.act_window,name:sm_split_purchase_order.action_split_purchase
+#: model:ir.model,name:sm_split_purchase_order.model_sm_purchase_split
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid "Split Purchase Order"
+msgstr "แยกใบสั่งซื้อ"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_child_ids
+msgid "Split Purchase Orders"
+msgstr "แยกใบสั่งซื้อ"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__result_ids
+msgid "Split Result"
+msgstr "แยกผล"
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid ""
+"The number includes the original RFQ. Each child receives an equal group of "
+"product lines; the original keeps the remaining lines."
+msgstr ""
+"หมายเลขดังกล่าวรวมถึง RFQ ต้นฉบับด้วย "
+"เด็กแต่ละคนจะได้รับกลุ่มผลิตภัณฑ์จำนวนเท่ากัน ต้นฉบับจะเก็บบรรทัดที่เหลือไว้"
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_links
+msgid "View Split PO"
+msgstr "ดูแยก PO"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "You need Purchase access to split purchase orders."
+msgstr "คุณต้องมีสิทธิ์ในการซื้อเพื่อแยกคำสั่งซื้อ"
