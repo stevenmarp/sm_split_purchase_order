@@ -1,0 +1,156 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:04+0000\n"
+"PO-Revision-Date: 2026-12-04 01:04+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid "Cancel"
+msgstr "取消"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__company_id
+msgid "Company"
+msgstr "公司"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__create_uid
+msgid "Created by"
+msgstr "创建人"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__create_date
+msgid "Created on"
+msgstr "创建日期"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__id
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__write_uid
+msgid "Last Updated by"
+msgstr "最后更新人"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__write_date
+msgid "Last Updated on"
+msgstr "最后更新时间"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__number_of_parts
+msgid "Number of split"
+msgstr "分割数"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid ""
+"Number of split must be between two and the number of product lines, "
+"including the original RFQ."
+msgstr "拆分数量必须介于 2 和产品线数量之间，包括原始 RFQ。"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Only draft or sent RFQs can be split."
+msgstr "只能拆分草稿或已发送的询价。"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Only unprocessed draft or sent RFQs can be split."
+msgstr "仅可以拆分未处理的草稿或已发送的询价。"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_parent_id
+msgid "Parent PO"
+msgstr "父采购订单"
+
+#. module: sm_split_purchase_order
+#: model:ir.model,name:sm_split_purchase_order.model_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__order_id
+msgid "Purchase Order"
+msgstr "采购订单"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Purchase Orders"
+msgstr "采购订单"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Select an RFQ from your allowed companies."
+msgstr "从您允许的公司中选择询价。"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Select exactly one draft RFQ to split."
+msgstr "仅选择一份草稿 RFQ 进行拆分。"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_child_count
+msgid "Split PO Count"
+msgstr "拆分采购订单计数"
+
+#. module: sm_split_purchase_order
+#: model:ir.actions.act_window,name:sm_split_purchase_order.action_split_purchase
+#: model:ir.model,name:sm_split_purchase_order.model_sm_purchase_split
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid "Split Purchase Order"
+msgstr "拆分采购订单"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_child_ids
+msgid "Split Purchase Orders"
+msgstr "拆分采购订单"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__result_ids
+msgid "Split Result"
+msgstr "分割结果"
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid ""
+"The number includes the original RFQ. Each child receives an equal group of "
+"product lines; the original keeps the remaining lines."
+msgstr "该数字包括原始询价。每个孩子都会收到同等的产品系列；原件保留其余行。"
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_links
+msgid "View Split PO"
+msgstr "查看拆分采购订单"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "You need Purchase access to split purchase orders."
+msgstr "您需要购买访问权限才能拆分采购订单。"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "id"
+msgstr "ID"

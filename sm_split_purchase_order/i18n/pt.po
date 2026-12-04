@@ -1,0 +1,163 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:04+0000\n"
+"PO-Revision-Date: 2026-12-04 01:04+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__display_name
+msgid "Display Name"
+msgstr "Nome"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__id
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__write_uid
+msgid "Last Updated by"
+msgstr "Última Atualização por"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__write_date
+msgid "Last Updated on"
+msgstr "Última Atualização em"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__number_of_parts
+msgid "Number of split"
+msgstr "Número de divisão"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid ""
+"Number of split must be between two and the number of product lines, "
+"including the original RFQ."
+msgstr ""
+"O número de divisão deve estar entre dois e o número de linhas de produtos, "
+"incluindo a RFQ original."
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Only draft or sent RFQs can be split."
+msgstr ""
+"Somente solicitações de cotação rascunhadas ou enviadas podem ser divididas."
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Only unprocessed draft or sent RFQs can be split."
+msgstr ""
+"Somente rascunhos não processados ​​ou solicitações de cotação enviadas "
+"podem ser divididas."
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_parent_id
+msgid "Parent PO"
+msgstr "PO pai"
+
+#. module: sm_split_purchase_order
+#: model:ir.model,name:sm_split_purchase_order.model_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__order_id
+msgid "Purchase Order"
+msgstr "Ordem de Compra"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Purchase Orders"
+msgstr "Pedidos de Compra"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Select an RFQ from your allowed companies."
+msgstr "Selecione uma RFQ entre suas empresas permitidas."
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Select exactly one draft RFQ to split."
+msgstr "Selecione exatamente um rascunho de RFQ para dividir."
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_child_count
+msgid "Split PO Count"
+msgstr "Contagem de pedidos divididos"
+
+#. module: sm_split_purchase_order
+#: model:ir.actions.act_window,name:sm_split_purchase_order.action_split_purchase
+#: model:ir.model,name:sm_split_purchase_order.model_sm_purchase_split
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid "Split Purchase Order"
+msgstr "Ordem de compra dividida"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_child_ids
+msgid "Split Purchase Orders"
+msgstr "Dividir pedidos de compra"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__result_ids
+msgid "Split Result"
+msgstr "Resultado dividido"
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid ""
+"The number includes the original RFQ. Each child receives an equal group of "
+"product lines; the original keeps the remaining lines."
+msgstr ""
+"O número inclui a RFQ original. Cada criança recebe um grupo igual de linhas"
+" de produtos; o original mantém as linhas restantes."
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_links
+msgid "View Split PO"
+msgstr "Ver pedido dividido"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "You need Purchase access to split purchase orders."
+msgstr "Você precisa de acesso de compra para dividir pedidos de compra."
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "id"
+msgstr "eu ia"

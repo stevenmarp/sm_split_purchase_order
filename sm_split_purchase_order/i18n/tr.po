@@ -1,0 +1,161 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 01:04+0000\n"
+"PO-Revision-Date: 2026-12-04 01:04+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid "Cancel"
+msgstr "İptal"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__company_id
+msgid "Company"
+msgstr "Firma"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__create_uid
+msgid "Created by"
+msgstr "Tarafından oluşturuldu"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__create_date
+msgid "Created on"
+msgstr "Oluşturuldu"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__display_name
+msgid "Display Name"
+msgstr "İsim Göster"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__id
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__write_uid
+msgid "Last Updated by"
+msgstr "Son Güncelleyen"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__write_date
+msgid "Last Updated on"
+msgstr "Son Güncelleme"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__number_of_parts
+msgid "Number of split"
+msgstr "Bölünme sayısı"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid ""
+"Number of split must be between two and the number of product lines, "
+"including the original RFQ."
+msgstr ""
+"Bölünme sayısı, orijinal RFQ da dahil olmak üzere iki ile ürün grubu sayısı "
+"arasında olmalıdır."
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Only draft or sent RFQs can be split."
+msgstr "Yalnızca taslak veya gönderilen RFQ'lar bölünebilir."
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Only unprocessed draft or sent RFQs can be split."
+msgstr "Yalnızca işlenmemiş taslak veya gönderilen RFQ'lar bölünebilir."
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_parent_id
+msgid "Parent PO"
+msgstr "Ana PO"
+
+#. module: sm_split_purchase_order
+#: model:ir.model,name:sm_split_purchase_order.model_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__order_id
+msgid "Purchase Order"
+msgstr "Satınalma Siparişi"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Purchase Orders"
+msgstr "Satınalma Siparişleri"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Select an RFQ from your allowed companies."
+msgstr "İzin verilen şirketlerinizden bir RFQ seçin."
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "Select exactly one draft RFQ to split."
+msgstr "Bölmek için tam olarak bir taslak RFQ seçin."
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_child_count
+msgid "Split PO Count"
+msgstr "PO Sayısını Böl"
+
+#. module: sm_split_purchase_order
+#: model:ir.actions.act_window,name:sm_split_purchase_order.action_split_purchase
+#: model:ir.model,name:sm_split_purchase_order.model_sm_purchase_split
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid "Split Purchase Order"
+msgstr "Satınalma Siparişini Böl"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_purchase_order__sm_split_child_ids
+msgid "Split Purchase Orders"
+msgstr "Satın Alma Siparişlerini Bölün"
+
+#. module: sm_split_purchase_order
+#: model:ir.model.fields,field_description:sm_split_purchase_order.field_sm_purchase_split__result_ids
+msgid "Split Result"
+msgstr "Bölünmüş Sonuç"
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_form
+msgid ""
+"The number includes the original RFQ. Each child receives an equal group of "
+"product lines; the original keeps the remaining lines."
+msgstr ""
+"Numara orijinal RFQ'yu içerir. Her çocuğa eşit sayıda ürün grubu verilir; "
+"orijinal kalan satırları korur."
+
+#. module: sm_split_purchase_order
+#: model_terms:ir.ui.view,arch_db:sm_split_purchase_order.view_purchase_split_links
+msgid "View Split PO"
+msgstr "Bölünmüş PO'yu görüntüle"
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "You need Purchase access to split purchase orders."
+msgstr ""
+"Satın alma siparişlerini bölmek için Satın alma erişimine ihtiyacınız var."
+
+#. module: sm_split_purchase_order
+#. odoo-python
+#: code:addons/sm_split_purchase_order/models/workflow.py:0
+msgid "id"
+msgstr "kimlik"
