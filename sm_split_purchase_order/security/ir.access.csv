@@ -1,0 +1,2 @@
+id,name,model_id,group_id/id,operation,domain
+access_wizard,Purchase workflow,sm.purchase.split,purchase.group_purchase_user,crud,
